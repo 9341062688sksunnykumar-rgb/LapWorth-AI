@@ -9,7 +9,7 @@ import pandas as pd
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
-st.set_page_config(page_title="LapWorth AI | Laptop intelligence", page_icon="\U0001f4bb", layout="wide")
+st.set_page_config(page_title="LapWorth AI Pro - Laptop Price Predictor | Sunny Kumar", page_icon="\U0001f4bb", layout="wide")
 
 st.markdown("""
 <style>
@@ -266,6 +266,9 @@ with st.sidebar:
     st.markdown('**Sunny Kumar**  \nStudent ID: Private  \nBCA AIML | Topic 47')
 
 if page == 'Market overview':
+    # SEO_DESCRIPTION
+    st.header('LapWorth AI Pro - Laptop Price Predictor')
+    st.text('Laptop price prediction and recommendations by Sunny Kumar.')
     hero('MARKET INTELLIGENCE / 01', 'Understand the laptop market.', 'Explore hardware specifications, historical pricing patterns and brand-level insights with an interactive analytics dashboard.', 'DATASET READY | HISTORICAL ANALYSIS')
     with st.container(border=True):
         section('Market filters', 'Refine the dataset to explore the laptop segment you care about.')
