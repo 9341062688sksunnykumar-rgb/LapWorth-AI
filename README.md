@@ -1,5 +1,10 @@
-# LapWorth AI — Sunny Kumar
-Topic 47 | BCA AIML, semester 3 | Regression
+# LapWorth AI Pro - Laptop Price Predictor
+
+Built by Sunny Kumar | BCA AIML, Semester 3 | Topic 47
+
+LapWorth AI Pro estimates laptop prices from hardware specifications and recommends configurations based on your budget.
+
+[Open the live app](https://lapworth-ai-elite.streamlit.app/)
 
 ## Windows terminal (PowerShell)
 Use Python 3.11 or 3.12. Extract ZIP and open terminal inside this folder.
